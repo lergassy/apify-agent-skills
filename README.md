@@ -1,6 +1,8 @@
 # Apify agent skills: China sourcing, TikTok Shop, Threads, flights, Lazada
 
-Agent skills that teach Claude Code, Cursor, Codex, Gemini CLI and other coding agents how to get e-commerce, social and travel data with [Apify](https://apify.com) Actors: which Actor to call for a request, an input that is known to work, what it costs and what usually goes wrong.
+> *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
+Agent skills that teach Claude Code, Cursor, Codex, Gemini CLI and other coding agents how to get e-commerce, social and travel data with [Apify](https://apify.com?fpr=wmeplu) Actors: which Actor to call for a request, an input that is known to work, what it costs and what usually goes wrong.
 
 Every skill was checked the same way: an agent that had only the skill wrote the Actor calls for five test requests (one deliberately out of scope), and every call was run on Apify. 20 Nov 2026: right Actor in 20 of 20 cases, all 16 runs returned data.
 
