@@ -34,7 +34,7 @@ Out of scope (the boundary):
 - Authentication via one of:
   - `apify login` (OAuth, if using the Apify CLI)
   - `APIFY_TOKEN` environment variable
-  - Token from [Apify Console → Settings → Integrations](https://console.apify.com/settings/integrations)
+  - Token from [Apify Console → Settings → Integrations](https://console.apify.com/settings/integrations?fpr=wmeplu)
 
 ## Workflow
 

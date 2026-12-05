@@ -4,7 +4,7 @@
   "title": "Lazada (Apify)",
   "description": "Lazada search, product pages, variants and reviews in ID, MY, SG, PH, TH, VN via Apify Actors",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/lergassy/lazada-scraper",
+  "websiteUrl": "https://apify.com/lergassy/lazada-scraper?fpr=wmeplu",
   "repository": {
     "url": "https://github.com/lergassy/apify-agent-skills",
     "source": "github"

@@ -4,7 +4,7 @@
   "title": "1688 & Alibaba Sourcing (Apify)",
   "description": "1688 and Alibaba wholesale search: price tiers, MOQ, variants, suppliers (Apify Actors)",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/blueskyscraper/1688-product-details-scraper",
+  "websiteUrl": "https://apify.com/blueskyscraper/1688-product-details-scraper?fpr=wmeplu",
   "repository": {
     "url": "https://github.com/lergassy/apify-agent-skills",
     "source": "github"

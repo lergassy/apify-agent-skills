@@ -4,7 +4,7 @@
   "title": "TikTok Shop (Apify)",
   "description": "TikTok Shop best sellers, videos, creators, shops, search and reviews in 15 markets (Apify)",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/lergassy/tiktok-shop-top-products-scraper",
+  "websiteUrl": "https://apify.com/lergassy/tiktok-shop-top-products-scraper?fpr=wmeplu",
   "repository": {
     "url": "https://github.com/lergassy/apify-agent-skills",
     "source": "github"

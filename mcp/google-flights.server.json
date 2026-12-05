@@ -4,7 +4,7 @@
   "title": "Google Flights (Apify)",
   "description": "Google Flights itineraries, price calendar, explore-anywhere and KAYAK fares via Apify Actors",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/lergassy/google-flights-scraper",
+  "websiteUrl": "https://apify.com/lergassy/google-flights-scraper?fpr=wmeplu",
   "repository": {
     "url": "https://github.com/lergassy/apify-agent-skills",
     "source": "github"

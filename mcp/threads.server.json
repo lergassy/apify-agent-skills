@@ -4,7 +4,7 @@
   "title": "Threads (Apify)",
   "description": "Meta Threads posts, keyword and hashtag search, replies and profiles without login (Apify)",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/lergassy/threads-scraper",
+  "websiteUrl": "https://apify.com/lergassy/threads-scraper?fpr=wmeplu",
   "repository": {
     "url": "https://github.com/lergassy/apify-agent-skills",
     "source": "github"

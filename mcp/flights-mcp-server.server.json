@@ -4,7 +4,7 @@
   "title": "Flights MCP Server",
   "description": "Live flight data for agents: Google Flights fares, Google vs KAYAK, cheapest dates and destinations",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/lergassy/flights-mcp-server",
+  "websiteUrl": "https://apify.com/lergassy/flights-mcp-server?fpr=wmeplu",
   "repository": {
     "url": "https://github.com/lergassy/apify-agent-skills",
     "source": "github"
